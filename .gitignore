@@ -1,0 +1,53 @@
+# ---> Unity ###
+
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+*.swp
+*.tmp
+*.user
+*.svd
+*.pdb
+*.mdb
+*.VC.db
+*.bak
+*.orig
+*.manifest
+
+# Gradle
+.gradle/
+*.gradle
+
+# Crashlytics
+crashlytics-build.properties
+fabric.properties
+
+# Auto-generated JetBrains Rider plugin
+.idea/
+
+# Visual Studio cache
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.svd
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Builds
+*.apk
+*.aab
+*.ipa
+
+# Unity Cloud Build
+[Uu]ser[Ll]og/
+
+# Other
